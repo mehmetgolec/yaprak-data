@@ -1,0 +1,12 @@
+{"pack": "egt_meb_2026_2027", "version": 1, "status": "official",
+ "source": "MEB 2026-2027 Eğitim Öğretim Yılı Çalışma Takvimi (meb.gov.tr, 13.06.2026); yarıyıl ve 2. ara tatil tarihleri haber kaynaklarından, doğrulanacak",
+ "items": [
+  {"def": "egt.okul_acilis", "date": "2026-09-14"},
+  {"def": "egt.ara_tatil", "date": "2026-11-16", "end": "2026-11-20", "t": "1. dönem ara tatili"},
+  {"def": "egt.karne", "date": "2027-01-22", "status": "provisional", "t": "Karne günü (1. dönem sonu)"},
+  {"def": "egt.yariyil", "date": "2027-01-25", "end": "2027-02-05", "status": "provisional"},
+  {"def": "egt.donem2", "date": "2027-02-08", "status": "provisional"},
+  {"def": "egt.ara_tatil", "date": "2027-03-08", "end": "2027-03-12", "status": "provisional", "t": "2. dönem ara tatili"},
+  {"def": "egt.ders_yili_sonu", "date": "2027-06-25"},
+  {"def": "egt.okul_acilis", "date": "2027-09-13", "status": "provisional", "t": "Okullar açılıyor (2027-2028, tahmini)"}
+ ]}

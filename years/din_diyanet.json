@@ -1,0 +1,353 @@
+{
+ "pack": "din_diyanet",
+ "version": 1,
+ "status": "official",
+ "source": "Diyanet İşleri Başkanlığı, Dini Günler 2025-2026-2027 (vakithesaplama.diyanet.gov.tr, icerik=152/153/154), 13.11.2026 tarihinde alındı",
+ "coverage": {
+  "from": "2025-12-21",
+  "to": "2027-12-31"
+ },
+ "monthStarts": [
+  {
+   "hy": 1447,
+   "hm": 7,
+   "date": "2025-12-21"
+  },
+  {
+   "hy": 1447,
+   "hm": 8,
+   "date": "2026-01-20"
+  },
+  {
+   "hy": 1447,
+   "hm": 9,
+   "date": "2026-02-19"
+  },
+  {
+   "hy": 1447,
+   "hm": 10,
+   "date": "2026-03-20"
+  },
+  {
+   "hy": 1447,
+   "hm": 11,
+   "date": "2026-04-18"
+  },
+  {
+   "hy": 1447,
+   "hm": 12,
+   "date": "2026-05-18"
+  },
+  {
+   "hy": 1448,
+   "hm": 1,
+   "date": "2026-06-16"
+  },
+  {
+   "hy": 1448,
+   "hm": 2,
+   "date": "2026-07-15"
+  },
+  {
+   "hy": 1448,
+   "hm": 3,
+   "date": "2026-08-14"
+  },
+  {
+   "hy": 1448,
+   "hm": 4,
+   "date": "2026-09-12"
+  },
+  {
+   "hy": 1448,
+   "hm": 5,
+   "date": "2026-10-12"
+  },
+  {
+   "hy": 1448,
+   "hm": 6,
+   "date": "2026-11-10"
+  },
+  {
+   "hy": 1448,
+   "hm": 7,
+   "date": "2026-12-10"
+  },
+  {
+   "hy": 1448,
+   "hm": 8,
+   "date": "2027-01-09"
+  },
+  {
+   "hy": 1448,
+   "hm": 9,
+   "date": "2027-02-08"
+  },
+  {
+   "hy": 1448,
+   "hm": 10,
+   "date": "2027-03-09"
+  },
+  {
+   "hy": 1448,
+   "hm": 11,
+   "date": "2027-04-08"
+  },
+  {
+   "hy": 1448,
+   "hm": 12,
+   "date": "2027-05-07"
+  },
+  {
+   "hy": 1449,
+   "hm": 1,
+   "date": "2027-06-06"
+  },
+  {
+   "hy": 1449,
+   "hm": 2,
+   "date": "2027-07-05"
+  },
+  {
+   "hy": 1449,
+   "hm": 3,
+   "date": "2027-08-03"
+  },
+  {
+   "hy": 1449,
+   "hm": 4,
+   "date": "2027-09-02"
+  },
+  {
+   "hy": 1449,
+   "hm": 5,
+   "date": "2027-10-01"
+  },
+  {
+   "hy": 1449,
+   "hm": 6,
+   "date": "2027-10-31"
+  },
+  {
+   "hy": 1449,
+   "hm": 7,
+   "date": "2027-11-29"
+  },
+  {
+   "hy": 1449,
+   "hm": 8,
+   "date": "2027-12-29"
+  }
+ ],
+ "days": [
+  {
+   "type": "ucAylar",
+   "date": "2025-12-21",
+   "hijri": "01 Receb 1447"
+  },
+  {
+   "type": "regaib",
+   "date": "2025-12-25",
+   "hijri": "05 Receb 1447"
+  },
+  {
+   "type": "mirac",
+   "date": "2026-01-15",
+   "hijri": "26 Receb 1447"
+  },
+  {
+   "type": "berat",
+   "date": "2026-02-02",
+   "hijri": "14 Şaban 1447"
+  },
+  {
+   "type": "ramazan",
+   "date": "2026-02-19",
+   "hijri": "01 Ramazan 1447"
+  },
+  {
+   "type": "kadir",
+   "date": "2026-03-16",
+   "hijri": "26 Ramazan 1447"
+  },
+  {
+   "type": "arefeRamazan",
+   "date": "2026-03-19",
+   "hijri": "29 Ramazan 1447"
+  },
+  {
+   "type": "ramazanBayrami",
+   "day": 1,
+   "date": "2026-03-20",
+   "hijri": "01 Şevval 1447"
+  },
+  {
+   "type": "ramazanBayrami",
+   "day": 2,
+   "date": "2026-03-21",
+   "hijri": "02 Şevval 1447"
+  },
+  {
+   "type": "ramazanBayrami",
+   "day": 3,
+   "date": "2026-03-22",
+   "hijri": "03 Şevval 1447"
+  },
+  {
+   "type": "arefeKurban",
+   "date": "2026-05-26",
+   "hijri": "09 Zilhicce 1447"
+  },
+  {
+   "type": "kurbanBayrami",
+   "day": 1,
+   "date": "2026-05-27",
+   "hijri": "10 Zilhicce 1447"
+  },
+  {
+   "type": "kurbanBayrami",
+   "day": 2,
+   "date": "2026-05-28",
+   "hijri": "11 Zilhicce 1447"
+  },
+  {
+   "type": "kurbanBayrami",
+   "day": 3,
+   "date": "2026-05-29",
+   "hijri": "12 Zilhicce 1447"
+  },
+  {
+   "type": "kurbanBayrami",
+   "day": 4,
+   "date": "2026-05-30",
+   "hijri": "13 Zilhicce 1447"
+  },
+  {
+   "type": "hicriYilbasi",
+   "date": "2026-06-16",
+   "hijri": "01 Muharrem 1448"
+  },
+  {
+   "type": "asure",
+   "date": "2026-06-25",
+   "hijri": "10 Muharrem 1448"
+  },
+  {
+   "type": "mevlid",
+   "date": "2026-08-24",
+   "hijri": "11 Rebiülevvel 1448"
+  },
+  {
+   "type": "ucAylar",
+   "date": "2026-12-10",
+   "hijri": "01 Receb 1448"
+  },
+  {
+   "type": "regaib",
+   "date": "2026-12-10",
+   "hijri": "01 Receb 1448"
+  },
+  {
+   "type": "mirac",
+   "date": "2027-01-04",
+   "hijri": "26 Receb 1448"
+  },
+  {
+   "type": "berat",
+   "date": "2027-01-22",
+   "hijri": "14 Şaban 1448"
+  },
+  {
+   "type": "ramazan",
+   "date": "2027-02-08",
+   "hijri": "01 Ramazan 1448"
+  },
+  {
+   "type": "kadir",
+   "date": "2027-03-05",
+   "hijri": "26 Ramazan 1448"
+  },
+  {
+   "type": "arefeRamazan",
+   "date": "2027-03-08",
+   "hijri": "29 Ramazan 1448"
+  },
+  {
+   "type": "ramazanBayrami",
+   "day": 1,
+   "date": "2027-03-09",
+   "hijri": "01 Şevval 1448"
+  },
+  {
+   "type": "ramazanBayrami",
+   "day": 2,
+   "date": "2027-03-10",
+   "hijri": "02 Şevval 1448"
+  },
+  {
+   "type": "ramazanBayrami",
+   "day": 3,
+   "date": "2027-03-11",
+   "hijri": "03 Şevval 1448"
+  },
+  {
+   "type": "arefeKurban",
+   "date": "2027-05-15",
+   "hijri": "09 Zilhicce 1448"
+  },
+  {
+   "type": "kurbanBayrami",
+   "day": 1,
+   "date": "2027-05-16",
+   "hijri": "10 Zilhicce 1448"
+  },
+  {
+   "type": "kurbanBayrami",
+   "day": 2,
+   "date": "2027-05-17",
+   "hijri": "11 Zilhicce 1448"
+  },
+  {
+   "type": "kurbanBayrami",
+   "day": 3,
+   "date": "2027-05-18",
+   "hijri": "12 Zilhicce 1448"
+  },
+  {
+   "type": "kurbanBayrami",
+   "day": 4,
+   "date": "2027-05-19",
+   "hijri": "13 Zilhicce 1448"
+  },
+  {
+   "type": "hicriYilbasi",
+   "date": "2027-06-06",
+   "hijri": "01 Muharrem 1449"
+  },
+  {
+   "type": "asure",
+   "date": "2027-06-15",
+   "hijri": "10 Muharrem 1449"
+  },
+  {
+   "type": "mevlid",
+   "date": "2027-08-13",
+   "hijri": "11 Rebiülevvel 1449"
+  },
+  {
+   "type": "ucAylar",
+   "date": "2027-11-29",
+   "hijri": "01 Receb 1449"
+  },
+  {
+   "type": "regaib",
+   "date": "2027-12-02",
+   "hijri": "04 Receb 1449"
+  },
+  {
+   "type": "mirac",
+   "date": "2027-12-24",
+   "hijri": "26 Receb 1449"
+  }
+ ]
+}

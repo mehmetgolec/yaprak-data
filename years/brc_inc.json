@@ -1,0 +1,21 @@
+{"pack": "brc_inc", "version": 1, "status": "official",
+ "source": "Astroloji almanakları (Merkür retrosu, ±1 gün); Çin yeni yılı; Yahudi takvimi (bayram ilk günü, bir önceki akşam başlar)",
+ "items": [
+  {"def": "brc.merkur_retro", "date": "2026-02-26", "end": "2026-03-20"},
+  {"def": "brc.merkur_retro", "date": "2026-06-29", "end": "2026-07-23"},
+  {"def": "brc.merkur_retro", "date": "2026-10-24", "end": "2026-11-13"},
+  {"def": "brc.merkur_retro", "date": "2027-02-09", "end": "2027-03-03"},
+  {"def": "brc.merkur_retro", "date": "2027-06-10", "end": "2027-07-04"},
+  {"def": "brc.merkur_retro", "date": "2027-10-07", "end": "2027-10-28"},
+  {"def": "brc.cin_yeni_yil", "date": "2026-02-17", "t": "Çin Yeni Yılı · At Yılı"},
+  {"def": "brc.cin_yeni_yil", "date": "2027-02-06", "t": "Çin Yeni Yılı · Keçi Yılı"},
+  {"def": "brc.cin_yeni_yil", "date": "2028-01-26", "t": "Çin Yeni Yılı · Maymun Yılı"},
+  {"def": "inc.yahudi", "date": "2026-04-02", "t": "Pesah (Hamursuz Bayramı)"},
+  {"def": "inc.yahudi", "date": "2026-09-12", "t": "Roş Aşana (Yahudi Yılbaşı)"},
+  {"def": "inc.yahudi", "date": "2026-09-21", "t": "Yom Kipur"},
+  {"def": "inc.yahudi", "date": "2026-12-05", "t": "Hanuka başlangıcı"},
+  {"def": "inc.yahudi", "date": "2027-04-22", "t": "Pesah (Hamursuz Bayramı)"},
+  {"def": "inc.yahudi", "date": "2027-10-02", "t": "Roş Aşana (Yahudi Yılbaşı)"},
+  {"def": "inc.yahudi", "date": "2027-10-11", "t": "Yom Kipur"},
+  {"def": "inc.yahudi", "date": "2027-12-25", "t": "Hanuka başlangıcı"}
+ ]}

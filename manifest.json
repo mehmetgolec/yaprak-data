@@ -1,0 +1,29 @@
+{
+ "version": 1,
+ "packs": {
+  "brc_inc": {
+   "version": 1,
+   "file": "years/brc_inc.json"
+  },
+  "din_diyanet": {
+   "version": 1,
+   "file": "years/din_diyanet.json"
+  },
+  "egt_meb_2026_2027": {
+   "version": 1,
+   "file": "years/egt_meb_2026_2027.json"
+  },
+  "egt_sinav_2027": {
+   "version": 1,
+   "file": "years/egt_sinav_2027.json"
+  },
+  "gok_tutulma": {
+   "version": 1,
+   "file": "years/gok_tutulma.json"
+  },
+  "res_idari": {
+   "version": 1,
+   "file": "years/res_idari.json"
+  }
+ }
+}

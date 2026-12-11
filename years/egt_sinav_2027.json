@@ -1,0 +1,14 @@
+{"pack": "egt_sinav_2027", "version": 1, "status": "provisional",
+ "source": "ÖSYM 2027 Sınav Takvimi (haber kaynakları üzerinden, osym.gov.tr'den doğrulanacak)",
+ "items": [
+  {"def": "egt.yks_basvuru", "date": "2027-02-04", "end": "2027-03-02"},
+  {"def": "egt.msu", "date": "2027-03-20"},
+  {"def": "egt.ales", "date": "2027-04-18", "t": "ALES/1"},
+  {"def": "egt.yks", "date": "2027-06-19", "end": "2027-06-20"},
+  {"def": "egt.ales", "date": "2027-07-11", "t": "ALES/2"},
+  {"def": "egt.dgs", "date": "2027-07-18"},
+  {"def": "egt.yks_sonuc", "date": "2027-07-21"},
+  {"def": "egt.kpss", "date": "2027-09-12", "t": "KPSS Lisans (GY-GK)"},
+  {"def": "egt.kpss", "date": "2027-09-18", "end": "2027-09-19", "t": "KPSS Alan Bilgisi"},
+  {"def": "egt.ales", "date": "2027-11-28", "t": "ALES/3"}
+ ]}

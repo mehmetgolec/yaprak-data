@@ -1,0 +1,18 @@
+{"pack": "gok_tutulma", "version": 1, "status": "official",
+ "source": "NASA Eclipse Web Site tutulma katalogları; Türkiye görünürlüğü TÜBİTAK duyurularıyla doğrulanacak",
+ "items": [
+  {"def": "gok.tutulma", "date": "2026-02-17", "t": "Halkalı Güneş tutulması", "d": "Antarktika'dan görülür; Türkiye'den görünmez."},
+  {"def": "gok.tutulma", "date": "2026-03-03", "t": "Tam Ay tutulması", "d": "Pasifik, Amerika ve Doğu Asya'dan görülür; Türkiye'den görünmez."},
+  {"def": "gok.tutulma", "date": "2026-08-12", "t": "Tam Güneş tutulması", "d": "Tam evre Grönland, İzlanda ve İspanya'dan görülür."},
+  {"def": "gok.tutulma", "date": "2026-08-28", "t": "Parçalı Ay tutulması", "d": "Türkiye'den izlenebilir (TÜBİTAK)."},
+  {"def": "gok.tutulma", "date": "2027-02-06", "t": "Halkalı Güneş tutulması", "d": "Güney Amerika ve Afrika'dan görülür; Türkiye'den görünmez."},
+  {"def": "gok.tutulma", "date": "2027-02-20", "t": "Yarı gölgeli Ay tutulması", "d": "Ay'da hafif bir kararma; çıplak gözle fark etmek zordur."},
+  {"def": "gok.tutulma", "date": "2027-07-18", "t": "Yarı gölgeli Ay tutulması", "d": "Çok zayıf bir yarı gölge tutulması."},
+  {"def": "gok.tutulma", "date": "2027-08-02", "t": "Tam Güneş tutulması (Türkiye'den parçalı)", "d": "Yüzyılın en uzun tam Güneş tutulmalarından biri; tam evre Kuzey Afrika ve Arabistan'dan görülür. Türkiye'den yaklaşık 11.20-14.13 arasında parçalı izlenir; Güneş'in %59-70'i örtülür. Mutlaka tutulma gözlüğü kullanın."},
+  {"def": "gok.tutulma", "date": "2027-08-17", "t": "Yarı gölgeli Ay tutulması", "d": "Ay'da hafif bir kararma."},
+  {"def": "gok.tutulma", "date": "2028-01-12", "t": "Parçalı Ay tutulması", "d": "Görünürlük için TÜBİTAK duyurusunu takip edin."},
+  {"def": "gok.tutulma", "date": "2028-01-26", "t": "Halkalı Güneş tutulması", "d": "Güney Amerika ve Batı Avrupa'dan görülür."},
+  {"def": "gok.tutulma", "date": "2028-07-06", "t": "Parçalı Ay tutulması", "d": "Görünürlük için TÜBİTAK duyurusunu takip edin."},
+  {"def": "gok.tutulma", "date": "2028-07-22", "t": "Tam Güneş tutulması", "d": "Avustralya ve Yeni Zelanda'dan görülür; Türkiye'den görünmez."},
+  {"def": "gok.tutulma", "date": "2028-12-31", "t": "Tam Ay tutulması", "d": "Görünürlük için TÜBİTAK duyurusunu takip edin."}
+ ]}
